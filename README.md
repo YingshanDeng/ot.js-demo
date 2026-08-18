@@ -1,3 +1,5 @@
+
+
 # ot.js-demo
 simple demo for ot.js
 
@@ -6,6 +8,8 @@ simple demo for ot.js
 npm install
 npm start
 ```
+
+Open http://localhost:3000 in your browser.
 
 ## License
 MIT
